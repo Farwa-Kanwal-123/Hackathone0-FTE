@@ -1,0 +1,130 @@
+2026-03-02 00:40:21 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 00:40:21 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 00:40:21 - FilesystemWatcher - ERROR - Error processing file AI_Employee_Vault\Drop\test_document.txt: 'FileDropItem' object has no attribute 'file_size_human'
+2026-03-02 00:40:21 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_test_document.txt
+2026-03-02 00:40:21 - FilesystemWatcher - ERROR - Error creating action file: 'FileDropItem' object has no attribute 'file_size_human'
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - New file detected: test_bronze.txt (65.00 B)
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - New file detected: test_document.txt (46.00 B)
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_test_bronze.txt
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - Removed original file from drop folder: test_bronze.txt
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_test_document.txt
+2026-03-02 00:40:58 - FilesystemWatcher - INFO - Removed original file from drop folder: test_document.txt
+2026-03-02 00:50:46 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 00:50:46 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 00:50:46 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 00:50:46 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 00:50:46 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 00:50:47 - FilesystemWatcher - INFO - New file detected: myfile.txt (9.00 B)
+2026-03-02 00:50:47 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-03-02 00:50:47 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_myfile.txt
+2026-03-02 00:50:47 - FilesystemWatcher - INFO - Removed original file from drop folder: myfile.txt
+2026-03-02 00:50:47 - FilesystemWatcher - INFO - Created action file: FILE_myfile_txt.md
+2026-03-02 00:51:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:51:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:52:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:52:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:52:56 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-02 00:52:56 - FilesystemWatcher - INFO - FilesystemWatcher shutting down
+2026-03-02 00:53:21 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 00:53:21 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 00:53:21 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 00:53:21 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 00:53:21 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 00:53:21 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:53:51 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:54:21 - FilesystemWatcher - INFO - New file detected: abc.txt (20.00 B)
+2026-03-02 00:55:31 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-03-02 00:55:31 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_abc.txt
+2026-03-02 00:55:31 - FilesystemWatcher - INFO - Removed original file from drop folder: abc.txt
+2026-03-02 00:55:31 - FilesystemWatcher - INFO - Created action file: FILE_abc_txt.md
+2026-03-02 00:56:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:56:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:57:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:57:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:58:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:58:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:59:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 00:59:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:00:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:00:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:01:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:01:31 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:02:01 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:02:08 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-02 01:02:08 - FilesystemWatcher - INFO - FilesystemWatcher shutting down
+2026-03-02 01:02:47 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 01:02:47 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 01:02:47 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 01:02:47 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 01:02:47 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 01:02:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:03:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:03:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:04:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - New file detected: test_run.txt (76.00 B)
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_test_run.txt
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Removed original file from drop folder: test_run.txt
+2026-03-02 01:04:38 - FilesystemWatcher - INFO - Created action file: FILE_test_run_txt.md
+2026-03-02 01:04:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:04:54 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 01:04:54 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 01:05:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:05:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:06:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:06:47 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:07:17 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:07:19 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-02 01:07:19 - FilesystemWatcher - INFO - FilesystemWatcher shutting down
+2026-03-02 01:07:25 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 01:07:25 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 01:07:25 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 01:07:25 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 01:07:25 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 01:07:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:07:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:08:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:08:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:09:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:09:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:10:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:10:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:11:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:11:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:12:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:12:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:13:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:13:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:14:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:14:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:15:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:15:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:16:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:16:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:17:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:17:55 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:18:25 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:18:47 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-02 01:18:47 - FilesystemWatcher - INFO - FilesystemWatcher shutting down
+2026-03-02 01:19:10 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-03-02 01:19:10 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Drop
+2026-03-02 01:19:10 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-02 01:19:10 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-02 01:19:10 - FilesystemWatcher - INFO - Check interval: 30 seconds
+2026-03-02 01:19:10 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:19:40 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:20:10 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:20:40 - FilesystemWatcher - INFO - New file detected: file.txt (15.00 B)
+2026-03-02 01:20:40 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-03-02 01:20:40 - FilesystemWatcher - INFO - Archived file to: AI_Employee_Vault\Drop\Archive\2026-03-02_file.txt
+2026-03-02 01:20:40 - FilesystemWatcher - INFO - Removed original file from drop folder: file.txt
+2026-03-02 01:20:40 - FilesystemWatcher - INFO - Created action file: FILE_file_txt.md
+2026-03-02 01:21:10 - FilesystemWatcher - DEBUG - No new items
+2026-03-02 01:21:40 - FilesystemWatcher - DEBUG - No new items
